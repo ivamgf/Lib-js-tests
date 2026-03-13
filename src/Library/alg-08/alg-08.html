@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cálculo de Área de Terreno</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Cálculo de Área de Terreno</h1>
+
+    <div class="form">
+
+      <label>Largura do terreno (m)</label>
+      <input type="number" id="largura" placeholder="Ex: 10">
+
+      <label>Comprimento do terreno (m)</label>
+      <input type="number" id="comprimento" placeholder="Ex: 20">
+
+      <label>Valor do metro quadrado (R$) - opcional</label>
+      <input type="number" id="valorMetro" placeholder="Ex: 500">
+
+      <button onclick="calcular()">Calcular</button>
+
+    </div>
+
+    <div class="resultado" id="resultado">
+      <p>Resultado aparecerá aqui</p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
