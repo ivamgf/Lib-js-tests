@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora de Velocidade Média</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Calculadora de Velocidade Média</h1>
+
+    <div class="form">
+
+      <label>Distância (km)</label>
+      <input type="number" id="distancia" placeholder="Ex: 120">
+
+      <label>Tempo</label>
+      <input type="number" id="tempo" placeholder="Ex: 2">
+
+      <label>Unidade de tempo</label>
+      <select id="unidade">
+        <option value="h">Horas</option>
+        <option value="min">Minutos</option>
+      </select>
+
+      <button onclick="calcular()">Calcular</button>
+
+    </div>
+
+    <div class="resultado" id="resultado">
+      <p>Resultado aparecerá aqui</p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

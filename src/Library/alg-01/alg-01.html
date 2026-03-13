@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora de Juros Compostos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Calculadora de Juros Compostos</h1>
+
+    <div class="form">
+
+      <label>Valor inicial (R$)</label>
+      <input type="number" id="valorInicial" placeholder="Ex: 1000">
+
+      <label>Período (meses)</label>
+      <input type="number" id="meses" placeholder="Ex: 12">
+
+      <button onclick="calcular()">Calcular</button>
+
+    </div>
+
+    <div class="resultado" id="resultado">
+      <p>Resultado aparecerá aqui</p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

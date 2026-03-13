@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Consumo de Combustível</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Consumo de Combustível</h1>
+
+    <div class="form">
+
+      <label>Distância percorrida (km)</label>
+      <input type="number" id="distancia" placeholder="Ex: 300">
+
+      <label>Combustível gasto (litros)</label>
+      <input type="number" id="combustivel" placeholder="Ex: 25">
+
+      <label>Combustível disponível (litros) - opcional</label>
+      <input type="number" id="combustivelDisponivel" placeholder="Ex: 10">
+
+      <button onclick="calcular()">Calcular</button>
+
+    </div>
+
+    <div class="resultado" id="resultado">
+      <p>Resultado aparecerá aqui</p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

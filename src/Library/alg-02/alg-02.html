@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Conversor de Moeda</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Conversor USD → BRL</h1>
+
+    <div class="form">
+
+      <label>Valor em dólar (USD)</label>
+      <input type="number" id="valorUSD" placeholder="Ex: 50">
+
+      <label>Cotação do dólar</label>
+      <input type="number" id="cotacao" step="0.01" placeholder="Ex: 5.20">
+
+      <button onclick="converter()">Converter</button>
+
+    </div>
+
+    <div class="resultado" id="resultado">
+      <p>Resultado aparecerá aqui</p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
